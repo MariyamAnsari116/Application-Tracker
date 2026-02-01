@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <h1>JobTracker</h1>
+      <ul>
+        <li><a href="#add-job">Add Job</a></li>
+        <li><a href="#job-list">Job List</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main container -->
+  <div class="container">
+    <section id="add-job">
+      <h2>Add a Job Application</h2>
+      <form id="jobForm">
+        <input type="text" id="company" placeholder="Company" required>
+        <input type="text" id="position" placeholder="Position" required>
+        <select id="status">
+          <option value="Applied">Applied</option>
+          <option value="Interview">Interview</option>
+          <option value="Offer">Offer</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section id="job-list">
+      <h2>Your Applications</h2>
+      <ul id="jobList">
+        <!-- Job items will appear here -->
+      </ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
